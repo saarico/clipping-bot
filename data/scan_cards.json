@@ -5,7 +5,7 @@
   "category": "Entertainment",
   "lane": "C",
   "rate": 2.0,
-  "budget_left": 17709.37,
+  "budget_left": 17704.95,
   "budget_total": 24000,
   "views": null,
   "clippers": 292,
@@ -39,7 +39,7 @@
   "category": "Gaming",
   "lane": "C",
   "rate": 2.0,
-  "budget_left": 3633.6,
+  "budget_left": 3628.99,
   "budget_total": 6000,
   "views": null,
   "clippers": 264,
@@ -70,38 +70,75 @@
   ]
  },
  {
-  "name": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
-  "org": "Clipping Culture",
+  "name": "Atomic Heart: The CUBE - Trailer Reaction",
+  "org": "Clip Farm",
   "category": "Entertainment",
   "lane": "C",
   "rate": 2.0,
-  "budget_left": 22836.34,
-  "budget_total": 24000,
+  "budget_left": 13979.89,
+  "budget_total": 20000,
   "views": null,
-  "clippers": 48,
+  "clippers": 121,
   "days_left": null,
-  "days_est": 157,
-  "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+  "days_est": 12,
+  "funded_ago": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
   "platforms": [
    "instagram",
    "tiktok",
    "youtube"
   ],
-  "submissions": 567,
+  "submissions": 314,
   "application_only": false,
   "pts": {
    "pay+budget": 24,
-   "paid out": 8,
-   "competition": 10,
+   "paid out": 17,
+   "competition": 6,
    "lane fit": 5,
-   "entertainment": 12,
+   "entertainment": 8,
    "platform guessed": 0
   },
-  "link": "https://contentrewards.com/c/campaigns/d95a817d-c922-4d7f-a533-26f5ffb7c3ec",
+  "link": "https://contentrewards.com/c/campaigns/d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
   "raw": "json",
-  "total": 82,
+  "total": 83,
   "verdict": "JOIN",
   "stops": []
+ },
+ {
+  "name": "$$15,000 CORE GAMING Campaign",
+  "org": "Reach",
+  "category": "Streamer",
+  "lane": "C",
+  "rate": 1.0,
+  "budget_left": 10062.6,
+  "budget_total": 19408.98,
+  "views": null,
+  "clippers": 196,
+  "days_left": null,
+  "days_est": 11,
+  "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "x",
+   "youtube"
+  ],
+  "submissions": 366,
+  "application_only": false,
+  "pts": {
+   "pay+budget": 17,
+   "paid out": 17,
+   "competition": 6,
+   "lane fit": 10,
+   "entertainment": 8,
+   "platform guessed": 0
+  },
+  "link": "https://contentrewards.com/c/campaigns/b0614c84-a926-4237-bf28-6ba7f768d436",
+  "raw": "json",
+  "total": 81,
+  "verdict": "STOP",
+  "stops": [
+   "wants a dedicated / niche-matching account (Reach style; rico dropped TJR for this 2026-10-30)"
+  ]
  },
  {
   "name": "Spyro A Realm Beyond - Reveal Clipping",
@@ -109,12 +146,12 @@
   "category": "Entertainment",
   "lane": "C",
   "rate": 2.0,
-  "budget_left": 31460.809999999998,
+  "budget_left": 31265.47,
   "budget_total": 41000,
   "views": null,
   "clippers": 223,
   "days_left": null,
-  "days_est": 18,
+  "days_est": 19,
   "funded_ago": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
   "platforms": [
    "instagram",
@@ -145,12 +182,12 @@
   "category": "Entertainment",
   "lane": "C",
   "rate": 1.5,
-  "budget_left": 22149.66,
+  "budget_left": 22148.26,
   "budget_total": 22400,
   "views": null,
   "clippers": 15,
   "days_left": null,
-  "days_est": 450,
+  "days_est": 471,
   "funded_ago": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
   "platforms": [
    "instagram",
@@ -174,57 +211,22 @@
   "stops": []
  },
  {
-  "name": "Viral Trends AI Video Clipping",
-  "org": "ClipLaunch",
-  "category": "Entertainment",
-  "lane": "C",
-  "rate": 1.25,
-  "budget_left": 3243.41,
-  "budget_total": 3500,
-  "views": null,
-  "clippers": 27,
-  "days_left": null,
-  "days_est": 152,
-  "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
-  "platforms": [
-   "instagram",
-   "tiktok",
-   "youtube"
-  ],
-  "submissions": 100,
-  "application_only": false,
-  "pts": {
-   "pay+budget": 14,
-   "paid out": 10,
-   "competition": 10,
-   "lane fit": 10,
-   "entertainment": 12,
-   "platform guessed": 0
-  },
-  "link": "https://contentrewards.com/c/campaigns/154996cb-c1dc-4530-8292-ec39a5599ae5",
-  "raw": "json",
-  "total": 78,
-  "verdict": "STOP",
-  "stops": [
-   "brand ad, not a show (rico: clips must grow the channels)"
-  ]
- },
- {
   "name": "Samsung Galaxy Foldable Phone Clipping Campaign",
   "org": "ClippedIn",
   "category": "Technology",
   "lane": "C",
   "rate": 2.0,
-  "budget_left": 10545.779999999999,
+  "budget_left": 10421.17,
   "budget_total": 15000,
   "views": null,
   "clippers": 85,
   "days_left": null,
-  "days_est": 31,
+  "days_est": 30,
   "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "instagram",
-   "tiktok"
+   "tiktok",
+   "youtube"
   ],
   "submissions": 173,
   "application_only": false,
@@ -245,54 +247,17 @@
   ]
  },
  {
-  "name": "$$15,000 CORE GAMING Campaign",
-  "org": "Reach",
-  "category": "Streamer",
-  "lane": "C",
-  "rate": 1.0,
-  "budget_left": 12918.06,
-  "budget_total": 19408.98,
-  "views": null,
-  "clippers": 148,
-  "days_left": null,
-  "days_est": 19,
-  "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
-  "platforms": [
-   "instagram",
-   "tiktok",
-   "x",
-   "youtube"
-  ],
-  "submissions": 242,
-  "application_only": false,
-  "pts": {
-   "pay+budget": 17,
-   "paid out": 14,
-   "competition": 6,
-   "lane fit": 10,
-   "entertainment": 8,
-   "platform guessed": 0
-  },
-  "link": "https://contentrewards.com/c/campaigns/b0614c84-a926-4237-bf28-6ba7f768d436",
-  "raw": "json",
-  "total": 76,
-  "verdict": "STOP",
-  "stops": [
-   "wants a dedicated / niche-matching account (Reach style; rico dropped TJR for this 2026-10-30)"
-  ]
- },
- {
   "name": "Reddit - Reviews Launch Clips",
   "org": "Clipping Culture",
   "category": "Entertainment",
   "lane": "C",
   "rate": 2.25,
-  "budget_left": 9123.54,
+  "budget_left": 9096.11,
   "budget_total": 10500,
   "views": null,
   "clippers": 17,
   "days_left": null,
-  "days_est": 151,
+  "days_est": 149,
   "funded_ago": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "instagram",
@@ -318,51 +283,17 @@
   ]
  },
  {
-  "name": "Atomic Heart: The CUBE - Trailer Reaction",
-  "org": "Clip Farm",
-  "category": "Entertainment",
-  "lane": "C",
-  "rate": 2.0,
-  "budget_left": 16156.53,
-  "budget_total": 20000,
-  "views": null,
-  "clippers": 116,
-  "days_left": null,
-  "days_est": 21,
-  "funded_ago": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
-  "platforms": [
-   "instagram",
-   "tiktok",
-   "youtube"
-  ],
-  "submissions": 287,
-  "application_only": false,
-  "pts": {
-   "pay+budget": 24,
-   "paid out": 10,
-   "competition": 6,
-   "lane fit": 5,
-   "entertainment": 8,
-   "platform guessed": 0
-  },
-  "link": "https://contentrewards.com/c/campaigns/d3f04fab-f89e-4aa4-9f69-83f0a70453aa",
-  "raw": "json",
-  "total": 74,
-  "verdict": "JOIN",
-  "stops": []
- },
- {
   "name": "Clip Pro Pickleball: CNPL Rallies & Highlights",
   "org": "Canadian National Pickleball League",
   "category": "Sports Highlights",
   "lane": "C",
   "rate": 1.5,
-  "budget_left": 2266.02,
+  "budget_left": 2266.01,
   "budget_total": 2500,
   "views": null,
   "clippers": 23,
   "days_left": null,
-  "days_est": 310,
+  "days_est": 313,
   "funded_ago": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
   "platforms": [
    "instagram",
@@ -393,12 +324,12 @@
   "category": "Gaming",
   "lane": "C",
   "rate": 2.0,
-  "budget_left": 1962.98,
+  "budget_left": 1962.91,
   "budget_total": 2100,
   "views": null,
   "clippers": 35,
   "days_left": null,
-  "days_est": 228,
+  "days_est": 232,
   "funded_ago": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "instagram",
@@ -424,17 +355,53 @@
   ]
  },
  {
+  "name": "Dr. Guillaume Dulude - Psychology Clipping",
+  "org": "Clipping Culture",
+  "category": "Entertainment",
+  "lane": "C",
+  "rate": null,
+  "budget_left": 10500,
+  "budget_total": 10500,
+  "views": null,
+  "clippers": 87,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "submissions": 256,
+  "application_only": false,
+  "pts": {
+   "pay+budget": 16,
+   "paid out": 5,
+   "competition": 10,
+   "lane fit": 7,
+   "entertainment": 12,
+   "platform guessed": 0
+  },
+  "link": "https://contentrewards.com/c/campaigns/43c7d7af-dc09-44cd-a88a-72dfc9d61a30",
+  "raw": "json",
+  "total": 69,
+  "verdict": "STOP",
+  "stops": [
+   "pays under $0.75/1k, or an auction/pool with no fixed rate"
+  ]
+ },
+ {
   "name": "Makeup Store Simulator by e.l.f",
   "org": "BloxClips",
   "category": "Roblox",
   "lane": "C",
   "rate": 1.0,
-  "budget_left": 15424.2,
+  "budget_left": 15421.34,
   "budget_total": 17500,
   "views": null,
   "clippers": 81,
   "days_left": null,
-  "days_est": 112,
+  "days_est": 114,
   "funded_ago": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "instagram",
@@ -465,19 +432,19 @@
   "category": "Entertainment",
   "lane": "C",
   "rate": 3.0,
-  "budget_left": 10267.21,
+  "budget_left": 10096.77,
   "budget_total": 12500,
   "views": null,
-  "clippers": 791,
+  "clippers": 789,
   "days_left": null,
-  "days_est": 67,
+  "days_est": 62,
   "funded_ago": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "instagram",
    "tiktok",
    "youtube"
   ],
-  "submissions": 3632,
+  "submissions": 3630,
   "application_only": false,
   "pts": {
    "pay+budget": 20,
@@ -499,12 +466,12 @@
   "category": "Gaming",
   "lane": "C",
   "rate": 1.5,
-  "budget_left": 4261.04,
+  "budget_left": 4260.98,
   "budget_total": 5000,
   "views": null,
   "clippers": 3,
   "days_left": null,
-  "days_est": 139,
+  "days_est": 141,
   "funded_ago": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "tiktok"
@@ -533,10 +500,10 @@
   "category": "Podcasts",
   "lane": "B",
   "rate": 1.25,
-  "budget_left": 8534.119999999999,
+  "budget_left": 8497.83,
   "budget_total": 9600,
   "views": null,
-  "clippers": 86,
+  "clippers": 87,
   "days_left": null,
   "days_est": 57,
   "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
@@ -545,7 +512,7 @@
    "x",
    "youtube"
   ],
-  "submissions": 165,
+  "submissions": 168,
   "application_only": false,
   "pts": {
    "pay+budget": 15,
@@ -564,22 +531,59 @@
   ]
  },
  {
+  "name": "$$5,000 Clixmas x Buffalo Wild Wings Campaign",
+  "org": "Reach",
+  "category": "Streamer",
+  "lane": "C",
+  "rate": 1.25,
+  "budget_left": 4462.37,
+  "budget_total": 5000,
+  "views": null,
+  "clippers": 8,
+  "days_left": null,
+  "days_est": 59,
+  "funded_ago": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "x",
+   "youtube"
+  ],
+  "submissions": 9,
+  "application_only": false,
+  "pts": {
+   "pay+budget": 14,
+   "paid out": 5,
+   "competition": 10,
+   "lane fit": 7,
+   "entertainment": 8,
+   "platform guessed": 0
+  },
+  "link": "https://contentrewards.com/c/campaigns/78632a7e-a207-495a-aeae-aecaad4fa3c3",
+  "raw": "json",
+  "total": 61,
+  "verdict": "STOP",
+  "stops": [
+   "wants a dedicated / niche-matching account (Reach style; rico dropped TJR for this 2026-10-30)"
+  ]
+ },
+ {
   "name": "S9 Trades Clips ",
   "org": "S9Trades",
   "category": "Entertainment",
   "lane": "C",
   "rate": 1.5,
-  "budget_left": 1443.59,
+  "budget_left": 1439.55,
   "budget_total": 3000,
   "views": null,
-  "clippers": 665,
+  "clippers": 706,
   "days_left": null,
   "days_est": 92,
   "funded_ago": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
   "platforms": [
    "tiktok"
   ],
-  "submissions": 2513,
+  "submissions": 2691,
   "application_only": false,
   "pts": {
    "pay+budget": 11,
@@ -596,49 +600,12 @@
   "stops": []
  },
  {
-  "name": "Call of Duty MW4 (en Fran\u00e7ais)",
-  "org": "French Clipping",
-  "category": null,
-  "lane": "C",
-  "rate": 2.0,
-  "budget_left": 4100.0,
-  "budget_total": 23000.0,
-  "views": null,
-  "clippers": 94,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 17,
-   "paid out": 12,
-   "competition": 10,
-   "lane fit": 7,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
-  "raw": " French Clipping \u00b7 4mo Call of Duty MW4 (en Fran\u00e7ais) $18.9K / $23K 94 $2 /1K ",
-  "total": 60,
-  "verdict": "STOP",
-  "stops": [
-   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)",
-   "not an English campaign (our accounts post in English)"
-  ]
- },
- {
   "name": "Eneba - Never Pay Full Price for Games",
   "org": "Eneba",
   "category": null,
   "lane": "C",
   "rate": 2.5,
-  "budget_left": 4100.0,
+  "budget_left": 4000.0,
   "budget_total": 10100.0,
   "views": null,
   "clippers": 60,
@@ -661,7 +628,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
-  "raw": " Eneba \u00b7 1mo Eneba - Never Pay Full Price for Games $6K / $10.1K 60 $2.50 /1K ",
+  "raw": " Eneba \u00b7 1mo Eneba - Never Pay Full Price for Games $6.1K / $10.1K 60 $2.50 /1K ",
   "total": 60,
   "verdict": "JOIN",
   "stops": []
@@ -708,19 +675,19 @@
   "category": "Lifestyle",
   "lane": "B",
   "rate": 0.5,
-  "budget_left": 18874.050000000003,
+  "budget_left": 17550.089999999997,
   "budget_total": 100000,
   "views": null,
-  "clippers": 1304,
+  "clippers": 1319,
   "days_left": null,
-  "days_est": 4,
+  "days_est": 3,
   "funded_ago": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
   "platforms": [
    "instagram",
    "tiktok",
    "youtube"
   ],
-  "submissions": 5237,
+  "submissions": 5315,
   "application_only": false,
   "pts": {
    "pay+budget": 12,
@@ -737,7 +704,7 @@
   "stops": [
    "pays under $0.75/1k, or an auction/pool with no fixed rate",
    "wants a dedicated / niche-matching account (Reach style; rico dropped TJR for this 2026-10-30)",
-   "budget runs out in about 4 day(s) at its current pace"
+   "budget runs out in about 3 day(s) at its current pace"
   ]
  },
  {
@@ -746,7 +713,7 @@
   "category": null,
   "lane": "C",
   "rate": 0.4,
-  "budget_left": 7100.0,
+  "budget_left": 7000.0,
   "budget_total": 16000.0,
   "views": null,
   "clippers": 77,
@@ -769,7 +736,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/94a42668-3fd9-43a2-ad83-d1644cef6b81",
-  "raw": " Coin Group Media \u00b7 3w CoinPoker Poker Highlights Only $8.9K / $16K 77 $0.40 /1K ",
+  "raw": " Coin Group Media \u00b7 3w CoinPoker Poker Highlights Only $9K / $16K 77 $0.40 /1K ",
   "total": 58,
   "verdict": "STOP",
   "stops": [
@@ -779,15 +746,49 @@
   ]
  },
  {
-  "name": "VALORANT \u00b7 Multi Angle Content",
-  "org": "The Clip Ship",
+  "name": "Perplexity Rohith x Joe Rogan",
+  "org": "Clip Farm",
   "category": null,
   "lane": "C",
-  "rate": 1.8,
-  "budget_left": 1100.0,
-  "budget_total": 3300.0,
+  "rate": 2.0,
+  "budget_left": 15783.0,
+  "budget_total": 15800.0,
   "views": null,
-  "clippers": 3,
+  "clippers": 1,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 24,
+   "paid out": 0,
+   "competition": 10,
+   "lane fit": 10,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
+  "raw": " Clip Farm \u00b7 today Perplexity Rohith x Joe Rogan $17 / $15.8K 1 $2 /1K ",
+  "total": 57,
+  "verdict": "MAYBE",
+  "stops": []
+ },
+ {
+  "name": "Call of Duty MW4 (en Fran\u00e7ais)",
+  "org": "French Clipping",
+  "category": null,
+  "lane": "C",
+  "rate": 1.5,
+  "budget_left": 4100.0,
+  "budget_total": 23000.0,
+  "views": null,
+  "clippers": 94,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -806,12 +807,13 @@
    "entertainment": 0,
    "platform guessed": -3
   },
-  "link": "https://contentrewards.com/c/campaigns/1a02ce97-1e93-43fb-bc4c-c8a582bad3f1",
-  "raw": " The Clip Ship \u00b7 4d VALORANT \u00b7 Multi Angle Content $2.2K / $3.3K 3 $1.80 /1K ",
+  "link": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
+  "raw": " French Clipping \u00b7 4mo Call of Duty MW4 (en Fran\u00e7ais) $18.9K / $23K 94 $1.50 /1K ",
   "total": 57,
   "verdict": "STOP",
   "stops": [
-   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)"
+   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)",
+   "not an English campaign (our accounts post in English)"
   ]
  },
  {
@@ -823,7 +825,7 @@
   "budget_left": 30000,
   "budget_total": 30000,
   "views": null,
-  "clippers": 619,
+  "clippers": 685,
   "days_left": null,
   "days_est": null,
   "funded_ago": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
@@ -833,7 +835,7 @@
    "x",
    "youtube"
   ],
-  "submissions": 2814,
+  "submissions": 3329,
   "application_only": false,
   "pts": {
    "pay+budget": 14,
@@ -858,7 +860,7 @@
   "category": null,
   "lane": "?",
   "rate": 2.0,
-  "budget_left": 15400.0,
+  "budget_left": 15500.0,
   "budget_total": 20000.0,
   "views": null,
   "clippers": 56,
@@ -881,7 +883,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/b069e7cb-f580-48b5-9a0c-87b9f74678a5",
-  "raw": " Clip Influence \u00b7 2w Sad Baby X Nook Nooks Clipping $4.6K / $20K 56 $2 /1K ",
+  "raw": " Clip Influence \u00b7 2w Sad Baby X Nook Nooks Clipping $4.5K / $20K 56 $2 /1K ",
   "total": 56,
   "verdict": "STOP",
   "stops": [
@@ -894,19 +896,19 @@
   "category": "Technology",
   "lane": "C",
   "rate": 1.0,
-  "budget_left": 14096.449999999953,
+  "budget_left": 13471.26999999996,
   "budget_total": 278400.35,
   "views": null,
-  "clippers": 4635,
+  "clippers": 4632,
   "days_left": null,
-  "days_est": 12,
+  "days_est": 11,
   "funded_ago": "7mo:eyJtb250aHMiOjcsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
   "platforms": [
    "instagram",
    "tiktok",
    "youtube"
   ],
-  "submissions": 35825,
+  "submissions": 35839,
   "application_only": false,
   "pts": {
    "pay+budget": 15,
@@ -934,7 +936,7 @@
   "budget_left": 6000.0,
   "budget_total": 12400.0,
   "views": null,
-  "clippers": 102,
+  "clippers": 101,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -954,81 +956,11 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26",
-  "raw": " The Clip Ship \u00b7 3w Mumford &amp; Sons / Chris Stapleton Live Performance $6.4K / $12.4K 102 $2 /1K ",
+  "raw": " The Clip Ship \u00b7 3w Mumford &amp; Sons / Chris Stapleton Live Performance $6.4K / $12.4K 101 $2 /1K ",
   "total": 54,
   "verdict": "STOP",
   "stops": [
    "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
-  "name": "[VIRAL] Slime Mart V4 Clipping",
-  "org": "Clip Influence",
-  "category": "Entertainment",
-  "lane": "C",
-  "rate": 0.8,
-  "budget_left": 19139.58,
-  "budget_total": 20000,
-  "views": null,
-  "clippers": 23,
-  "days_left": null,
-  "days_est": 22,
-  "funded_ago": "1d:eyJkYXlzIjoxLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
-  "platforms": [
-   "instagram",
-   "tiktok"
-  ],
-  "submissions": 42,
-  "application_only": false,
-  "pts": {
-   "pay+budget": 16,
-   "paid out": 2,
-   "competition": 10,
-   "lane fit": 5,
-   "entertainment": 4,
-   "platform guessed": 0
-  },
-  "link": "https://contentrewards.com/c/campaigns/0932f5db-2645-4de7-8d5d-d41bbaabd101",
-  "raw": "json",
-  "total": 51,
-  "verdict": "MAYBE",
-  "stops": []
- },
- {
-  "name": "Call of Duty MW4 \u0639\u0631\u0628\u064a V2",
-  "org": "Arabic Clipping",
-  "category": null,
-  "lane": "C",
-  "rate": 1.0,
-  "budget_left": 9000.0,
-  "budget_total": 26300.0,
-  "views": null,
-  "clippers": 132,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 15,
-   "paid out": 12,
-   "competition": 6,
-   "lane fit": 7,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/0afd04db-e183-4411-9957-0b890ef272b5",
-  "raw": " Arabic Clipping \u00b7 2mo Call of Duty MW4 \u0639\u0631\u0628\u064a V2 $17.3K / $26.3K 132 $1 /1K ",
-  "total": 51,
-  "verdict": "STOP",
-  "stops": [
-   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)",
-   "not an English campaign (our accounts post in English)"
   ]
  },
  {
@@ -1037,10 +969,10 @@
   "category": null,
   "lane": "?",
   "rate": 2.0,
-  "budget_left": 2500.0,
+  "budget_left": 2300.0,
   "budget_total": 6000.0,
   "views": null,
-  "clippers": 40,
+  "clippers": 48,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -1060,48 +992,11 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/da1b48e8-d67c-43ad-8518-93ac6fa936f4",
-  "raw": " ClipUp Official \u00b7 1w TROLLHEIM: GNOMES Clipping $3.5K / $6K 40 $2 /1K ",
+  "raw": " ClipUp Official \u00b7 1w TROLLHEIM: GNOMES Clipping $3.7K / $6K 48 $2 /1K ",
   "total": 50,
   "verdict": "STOP",
   "stops": [
    "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
-  "name": "GTA 6 Music Clipping Campaign",
-  "org": "Placements",
-  "category": null,
-  "lane": "C",
-  "rate": 0.5,
-  "budget_left": 1000.0,
-  "budget_total": 5000.0,
-  "views": null,
-  "clippers": 33,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 7,
-   "paid out": 12,
-   "competition": 10,
-   "lane fit": 10,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
-  "raw": " Placements \u00b7 1mo GTA 6 Music Clipping Campaign $4K / $5K 33 $0.50 /1K ",
-  "total": 50,
-  "verdict": "STOP",
-  "stops": [
-   "pays under $0.75/1k, or an auction/pool with no fixed rate",
-   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)"
   ]
  },
  {
@@ -1110,7 +1005,7 @@
   "category": null,
   "lane": "C",
   "rate": 1.0,
-  "budget_left": 652.0,
+  "budget_left": 650.0,
   "budget_total": 1500.0,
   "views": null,
   "clippers": 18,
@@ -1133,7 +1028,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/2c1875a7-4ac7-4f73-a263-859c39072628",
-  "raw": " Artist Influence \u00b7 1mo Ordley: Everything I Don&#x27;t Know Hopecore/Meme $848 / $1.5K 18 $1 /1K ",
+  "raw": " Artist Influence \u00b7 1mo Ordley: Everything I Don&#x27;t Know Hopecore/Meme $850 / $1.5K 18 $1 /1K ",
   "total": 50,
   "verdict": "STOP",
   "stops": [
@@ -1149,7 +1044,7 @@
   "budget_left": 8300.0,
   "budget_total": 10000.0,
   "views": null,
-  "clippers": 63,
+  "clippers": 67,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -1169,43 +1064,9 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
-  "raw": " ClipHaus \u00b7 3w NBA FRANCE $1.7K / $10K 63 $1 /1K ",
+  "raw": " ClipHaus \u00b7 3w NBA FRANCE $1.7K / $10K 67 $1 /1K ",
   "total": 50,
   "verdict": "MAYBE",
-  "stops": []
- },
- {
-  "name": "Perplexity Rohith x Joe Rogan",
-  "org": "Clip Farm",
-  "category": null,
-  "lane": "C",
-  "rate": 2.0,
-  "budget_left": 15800.0,
-  "budget_total": 15800.0,
-  "views": null,
-  "clippers": 0,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 22,
-   "paid out": 0,
-   "competition": 5,
-   "lane fit": 10,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7",
-  "raw": " Clip Farm \u00b7 today Perplexity Rohith x Joe Rogan $0 / $15.8K 0 $2 /1K ",
-  "total": 47,
-  "verdict": "SKIP",
   "stops": []
  },
  {
@@ -1214,10 +1075,10 @@
   "category": null,
   "lane": "C",
   "rate": 1.0,
-  "budget_left": 900.0,
+  "budget_left": 700.0,
   "budget_total": 2000.0,
   "views": null,
-  "clippers": 238,
+  "clippers": 257,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -1237,11 +1098,86 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/1753e992-020d-4224-81ab-503bc5a72516",
-  "raw": " ASG Clips \u00b7 1w BKB Highlights: Bare Knuckle KOs, Ready to Clip $1.1K / $2K 238 $1 /1K ",
+  "raw": " ASG Clips \u00b7 1w BKB Highlights: Bare Knuckle KOs, Ready to Clip $1.3K / $2K 257 $1 /1K ",
   "total": 47,
   "verdict": "STOP",
   "stops": [
    "budget left under $1,000"
+  ]
+ },
+ {
+  "name": "GTA 6 Music Clipping Campaign",
+  "org": "Placements",
+  "category": null,
+  "lane": "C",
+  "rate": 0.5,
+  "budget_left": 800.0,
+  "budget_total": 5000.0,
+  "views": null,
+  "clippers": 34,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 5,
+   "paid out": 12,
+   "competition": 10,
+   "lane fit": 10,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
+  "raw": " Placements \u00b7 1mo GTA 6 Music Clipping Campaign $4.2K / $5K 34 $0.50 /1K ",
+  "total": 47,
+  "verdict": "STOP",
+  "stops": [
+   "pays under $0.75/1k, or an auction/pool with no fixed rate",
+   "budget left under $1,000",
+   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)"
+  ]
+ },
+ {
+  "name": "Call of Duty MW4 \u0639\u0631\u0628\u064a V2",
+  "org": "Arabic Clipping",
+  "category": null,
+  "lane": "C",
+  "rate": 0.8,
+  "budget_left": 9000.0,
+  "budget_total": 26300.0,
+  "views": null,
+  "clippers": 132,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 12,
+   "paid out": 12,
+   "competition": 6,
+   "lane fit": 7,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/0afd04db-e183-4411-9957-0b890ef272b5",
+  "raw": " Arabic Clipping \u00b7 2mo Call of Duty MW4 \u0639\u0631\u0628\u064a V2 $17.3K / $26.3K 132 $0.80 /1K ",
+  "total": 47,
+  "verdict": "STOP",
+  "stops": [
+   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)",
+   "not an English campaign (our accounts post in English)"
   ]
  },
  {
@@ -1250,7 +1186,7 @@
   "category": null,
   "lane": "C",
   "rate": 1.0,
-  "budget_left": 2348.0,
+  "budget_left": 2341.0,
   "budget_total": 2500.0,
   "views": null,
   "clippers": 4,
@@ -1273,7 +1209,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/9a1cf343-061c-4dce-a3f7-884a9fea9cd9",
-  "raw": " Artist Influence \u00b7 2d My Only Vice (feat. The Weeknd) (from GTAVI) $152 / $2.5K 4 $1 /1K ",
+  "raw": " Artist Influence \u00b7 2d My Only Vice (feat. The Weeknd) (from GTAVI) $159 / $2.5K 4 $1 /1K ",
   "total": 46,
   "verdict": "SKIP",
   "stops": []
@@ -1315,15 +1251,15 @@
   ]
  },
  {
-  "name": "Farline - \"Going Home\" Rock Single Campaign",
-  "org": "Farline",
+  "name": "Clipping Outlaws",
+  "org": "META-KLAGE",
   "category": null,
   "lane": "?",
   "rate": 2.0,
-  "budget_left": 200.0,
-  "budget_total": 1500.0,
+  "budget_left": 3500.0,
+  "budget_total": 5000.0,
   "views": null,
-  "clippers": 75,
+  "clippers": 67,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -1335,20 +1271,55 @@
   "submissions": null,
   "application_only": null,
   "pts": {
-   "pay+budget": 13,
-   "paid out": 12,
+   "pay+budget": 17,
+   "paid out": 9,
    "competition": 10,
    "lane fit": 0,
    "entertainment": 0,
    "platform guessed": -3
   },
-  "link": "https://contentrewards.com/c/campaigns/01034da3-5bc5-485e-916d-c7b7e0481c44",
-  "raw": " Farline \u00b7 3d Farline - &quot;Going Home&quot; Rock Single Campaign $1.3K / $1.5K 75 $2 /1K ",
+  "link": "https://contentrewards.com/c/campaigns/7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
+  "raw": " Clipping Outlaws \u00b7 2mo META-KLAGE $5,000 Budget $2 CPM $1.5K / $5K 67 $2 /1K ",
+  "total": 46,
+  "verdict": "STOP",
+  "stops": [
+   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
+  ]
+ },
+ {
+  "name": "MMA RISE TO CHAMPION (Roblox)",
+  "org": "ClipMatrix",
+  "category": "Roblox",
+  "lane": "C",
+  "rate": 1.0,
+  "budget_left": 1000,
+  "budget_total": 1000,
+  "views": null,
+  "clippers": 15,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": "today",
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "submissions": 22,
+  "application_only": false,
+  "pts": {
+   "pay+budget": 10,
+   "paid out": 2,
+   "competition": 10,
+   "lane fit": 10,
+   "entertainment": 0,
+   "platform guessed": 0
+  },
+  "link": "https://contentrewards.com/c/campaigns/076b5d08-ff13-453b-9350-2f8c4961535a",
+  "raw": "json",
   "total": 44,
   "verdict": "STOP",
   "stops": [
-   "budget left under $1,000",
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
+   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)"
   ]
  },
  {
@@ -1360,7 +1331,7 @@
   "budget_left": 30000,
   "budget_total": 30000,
   "views": null,
-  "clippers": 3450,
+  "clippers": 3503,
   "days_left": null,
   "days_est": null,
   "funded_ago": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
@@ -1370,7 +1341,7 @@
    "x",
    "youtube"
   ],
-  "submissions": 28305,
+  "submissions": 28892,
   "application_only": false,
   "pts": {
    "pay+budget": 12,
@@ -1395,7 +1366,7 @@
   "category": null,
   "lane": "?",
   "rate": 1.0,
-  "budget_left": 2600.0,
+  "budget_left": 2500.0,
   "budget_total": 13900.0,
   "views": null,
   "clippers": 37,
@@ -1418,7 +1389,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/9518840f-dcd7-4103-8aac-c4796c9a2e4a",
-  "raw": " VitaClips \u00b7 1w Santa Cruz Medicinals Clipping $11.3K / $13.9K 37 $1 /1K ",
+  "raw": " VitaClips \u00b7 1w Santa Cruz Medicinals Clipping $11.4K / $13.9K 37 $1 /1K ",
   "total": 43,
   "verdict": "STOP",
   "stops": [
@@ -1535,50 +1506,12 @@
   "stops": []
  },
  {
-  "name": "Last Shot | The Viral Clipping Challenge",
-  "org": "Last Shot AZ",
-  "category": "Personal Brand",
-  "lane": "C",
-  "rate": 1.0,
-  "budget_left": 1798.4,
-  "budget_total": 2000,
-  "views": null,
-  "clippers": 5,
-  "days_left": null,
-  "days_est": 186,
-  "funded_ago": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
-  "platforms": [
-   "facebook",
-   "instagram",
-   "tiktok",
-   "x",
-   "youtube"
-  ],
-  "submissions": 11,
-  "application_only": false,
-  "pts": {
-   "pay+budget": 12,
-   "paid out": 5,
-   "competition": 10,
-   "lane fit": 2,
-   "entertainment": 0,
-   "platform guessed": 0
-  },
-  "link": "https://contentrewards.com/c/campaigns/0df2875c-02b7-4651-b837-26017ef8c777",
-  "raw": "json",
-  "total": 40,
-  "verdict": "STOP",
-  "stops": [
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
   "name": "Fundingpips Clipping",
   "org": "FundingPips",
   "category": null,
   "lane": "?",
   "rate": 4.0,
-  "budget_left": 1700.0,
+  "budget_left": 1600.0,
   "budget_total": 4000.0,
   "views": null,
   "clippers": null,
@@ -1601,7 +1534,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
-  "raw": " FundingPips \u00b7 6mo Fundingpips Clipping $2.3K / $4K 2.7K $4 /1K ",
+  "raw": " FundingPips \u00b7 6mo Fundingpips Clipping $2.4K / $4K 2.7K $4 /1K ",
   "total": 40,
   "verdict": "STOP",
   "stops": [
@@ -1682,49 +1615,12 @@
   ]
  },
  {
-  "name": "Tom Segura Clips",
-  "org": "YMH Studios",
-  "category": null,
-  "lane": "?",
-  "rate": 1.0,
-  "budget_left": 900.0,
-  "budget_total": 5000.0,
-  "views": null,
-  "clippers": 47,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 8,
-   "paid out": 12,
-   "competition": 10,
-   "lane fit": 0,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/887f0602-3f2e-47c4-b555-e1027018c42c",
-  "raw": " YMH Studios \u00b7 5d Tom Segura Clips $4.1K / $5K 47 $1 /1K ",
-  "total": 38,
-  "verdict": "STOP",
-  "stops": [
-   "budget left under $1,000",
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
   "name": "Backyard Breaks [Clipping Campaign]",
   "org": "ClipHouse",
   "category": null,
   "lane": "?",
   "rate": 2.0,
-  "budget_left": 7500.0,
+  "budget_left": 7300.0,
   "budget_total": 120100.0,
   "views": null,
   "clippers": 459,
@@ -1747,7 +1643,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/e509f6d0-13bf-42bc-8450-09e12c216c33",
-  "raw": " ClipHouse \u00b7 6mo Backyard Breaks [Clipping Campaign] $112.6K / $120.1K 459 $2 /1K ",
+  "raw": " ClipHouse \u00b7 6mo Backyard Breaks [Clipping Campaign] $112.8K / $120.1K 459 $2 /1K ",
   "total": 38,
   "verdict": "STOP",
   "stops": [
@@ -1760,10 +1656,10 @@
   "category": null,
   "lane": "?",
   "rate": 1.0,
-  "budget_left": 18500.0,
+  "budget_left": 18400.0,
   "budget_total": 20000.0,
   "views": null,
-  "clippers": 156,
+  "clippers": 158,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -1783,47 +1679,10 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/0ac1cf8c-9b76-4ae4-843a-bc81b4797440",
-  "raw": " Distributed \u00b7 3w Listable Slideshows $1.5K / $20K 156 $1 /1K ",
+  "raw": " Distributed \u00b7 3w Listable Slideshows $1.6K / $20K 158 $1 /1K ",
   "total": 38,
   "verdict": "STOP",
   "stops": [
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
-  "name": "Reach",
-  "org": "/1K",
-  "category": null,
-  "lane": "?",
-  "rate": 1.25,
-  "budget_left": 4491.0,
-  "budget_total": 5000.0,
-  "views": null,
-  "clippers": 8,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 14,
-   "paid out": 5,
-   "competition": 10,
-   "lane fit": 0,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/78632a7e-a207-495a-aeae-aecaad4fa3c3",
-  "raw": " Reach \u00b7 6d $5,000 Clixmas x Buffalo Wild Wings Campaign $509 / $5K 8 $1.25 /1K ",
-  "total": 36,
-  "verdict": "STOP",
-  "stops": [
-   "wants a dedicated / niche-matching account (Reach style; rico dropped TJR for this 2026-10-30)",
    "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
   ]
  },
@@ -1833,8 +1692,8 @@
   "category": null,
   "lane": "?",
   "rate": null,
-  "budget_left": 135100.0,
-  "budget_total": 170100.0,
+  "budget_left": 110000.0,
+  "budget_total": 145100.0,
   "views": null,
   "clippers": null,
   "days_left": null,
@@ -1856,7 +1715,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
-  "raw": " Clip Farm \u00b7 5mo BOXABL $35K / $170.1K 1K \u2066$1\u2013$2\u2069 /1K ",
+  "raw": " Clip Farm \u00b7 5mo BOXABL $35.1K / $145.1K 1K \u2066$1\u2013$2\u2069 /1K ",
   "total": 35,
   "verdict": "STOP",
   "stops": [
@@ -1873,7 +1732,7 @@
   "budget_left": 2500.0,
   "budget_total": 12900.0,
   "views": null,
-  "clippers": 396,
+  "clippers": 398,
   "days_left": null,
   "days_est": null,
   "funded_ago": null,
@@ -1893,10 +1752,47 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5",
-  "raw": " Jason Wojo \u00b7 4w Jason Wojo Clipping Coach &amp; Mentor Viral Clips $10.4K / $12.9K 396 $1 /1K ",
+  "raw": " Jason Wojo \u00b7 4w Jason Wojo Clipping Coach &amp; Mentor Viral Clips $10.4K / $12.9K 398 $1 /1K ",
   "total": 35,
   "verdict": "STOP",
   "stops": [
+   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
+  ]
+ },
+ {
+  "name": "Any Given Friday - Clipping",
+  "org": "/1K",
+  "category": null,
+  "lane": "?",
+  "rate": 2.0,
+  "budget_left": 326.0,
+  "budget_total": 1000.0,
+  "views": null,
+  "clippers": 666,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 13,
+   "paid out": 12,
+   "competition": 3,
+   "lane fit": 0,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/fa5416c5-4bec-458c-9e4c-6351d7d9db77",
+  "raw": " Any Given Friday - Clipping \u00b7 1w Sophia Galat\u00e9 - $2 per 1k Views $674 / $1K 666 $2 /1K ",
+  "total": 35,
+  "verdict": "STOP",
+  "stops": [
+   "budget left under $1,000",
    "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
   ]
  },
@@ -2007,12 +1903,49 @@
   ]
  },
  {
+  "name": "Tom Segura Clips",
+  "org": "YMH Studios",
+  "category": null,
+  "lane": "?",
+  "rate": 1.0,
+  "budget_left": 400.0,
+  "budget_total": 5000.0,
+  "views": null,
+  "clippers": 51,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 8,
+   "paid out": 9,
+   "competition": 10,
+   "lane fit": 0,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/887f0602-3f2e-47c4-b555-e1027018c42c",
+  "raw": " YMH Studios \u00b7 6d Tom Segura Clips $4.6K / $5K 51 $1 /1K ",
+  "total": 33,
+  "verdict": "STOP",
+  "stops": [
+   "budget left under $1,000",
+   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
+  ]
+ },
+ {
   "name": "Popov kliping kampanja \"Puma\"",
   "org": "Clip Me",
   "category": null,
   "lane": "?",
   "rate": 0.3,
-  "budget_left": 406.0,
+  "budget_left": 364.0,
   "budget_total": 1000.0,
   "views": null,
   "clippers": 18,
@@ -2035,52 +1968,12 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/16df4a14-8baf-4898-a8ce-73b250f5bba7",
-  "raw": " Clip Me \u00b7 5d Popov kliping kampanja &quot;Puma&quot; $594 / $1K 18 $0.30 /1K ",
+  "raw": " Clip Me \u00b7 5d Popov kliping kampanja &quot;Puma&quot; $636 / $1K 18 $0.30 /1K ",
   "total": 33,
   "verdict": "STOP",
   "stops": [
    "pays under $0.75/1k, or an auction/pool with no fixed rate",
    "budget left under $1,000",
-   "pays under $0.50 per 1k views (board filter 2026-10-31)",
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
-  "name": "Ascent League & Deadlock UGC",
-  "org": "Ascent GG",
-  "category": null,
-  "lane": "?",
-  "rate": 0.3,
-  "budget_left": 400.0,
-  "budget_total": 3000.0,
-  "views": null,
-  "clippers": 14,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 5,
-   "paid out": 12,
-   "competition": 10,
-   "lane fit": 0,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/a0a4dccd-61aa-40fb-ac6f-3770eb7c60db",
-  "raw": " Ascent GG \u00b7 4d Ascent League &amp; Deadlock UGC $2.6K / $3K 14 $0.30 /1K ",
-  "total": 33,
-  "verdict": "STOP",
-  "stops": [
-   "pays under $0.75/1k, or an auction/pool with no fixed rate",
-   "budget left under $1,000",
-   "brand ad, not a show (rico: clips must grow the channels)",
    "pays under $0.50 per 1k views (board filter 2026-10-31)",
    "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
   ]
@@ -2129,7 +2022,7 @@
   "category": null,
   "lane": "?",
   "rate": 1.0,
-  "budget_left": 200.0,
+  "budget_left": 100.0,
   "budget_total": 5900.0,
   "views": null,
   "clippers": 42,
@@ -2152,8 +2045,45 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
-  "raw": " Lucas clipping \u00b7 3mo Lucas Clipping Cycle 2 $5.7K / $5.9K 42 $1 /1K ",
+  "raw": " Lucas clipping \u00b7 3mo Lucas Clipping Cycle 2 $5.8K / $5.9K 42 $1 /1K ",
   "total": 33,
+  "verdict": "STOP",
+  "stops": [
+   "budget left under $1,000",
+   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
+  ]
+ },
+ {
+  "name": "Marathon Clipping Campaign 2",
+  "org": "Clouted",
+  "category": null,
+  "lane": "?",
+  "rate": 1.5,
+  "budget_left": 917.0,
+  "budget_total": 1500.0,
+  "views": null,
+  "clippers": 174,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 11,
+   "paid out": 9,
+   "competition": 6,
+   "lane fit": 0,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/0c68d1ab-3112-4454-8dbf-1e8d58893451",
+  "raw": " Clouted \u00b7 6d Marathon Clipping Campaign 2 $583 / $1.5K 174 $1.50 /1K ",
+  "total": 32,
   "verdict": "STOP",
   "stops": [
    "budget left under $1,000",
@@ -2310,49 +2240,12 @@
   ]
  },
  {
-  "name": "MasterClass - Mark Deymaz",
-  "org": "Clouted",
-  "category": null,
-  "lane": "?",
-  "rate": 1.0,
-  "budget_left": 407.0,
-  "budget_total": 1000.0,
-  "views": null,
-  "clippers": 151,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 8,
-   "paid out": 12,
-   "competition": 6,
-   "lane fit": 0,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/84971292-75ee-428b-9e81-d92b77c00f42",
-  "raw": " Clouted \u00b7 1w MasterClass - Mark Deymaz $593 / $1K 151 $1 /1K ",
-  "total": 32,
-  "verdict": "STOP",
-  "stops": [
-   "budget left under $1,000",
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
   "name": "Kim Constable \u00b7 FAN PAGE CLIPPING",
   "org": "creatorXchange",
   "category": null,
   "lane": "?",
   "rate": 2.0,
-  "budget_left": 4055.0,
+  "budget_left": 4052.0,
   "budget_total": 4500.0,
   "views": null,
   "clippers": 257,
@@ -2375,7 +2268,7 @@
    "platform guessed": -3
   },
   "link": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-  "raw": " creatorXchange \u00b7 1mo Kim Constable \u00b7 FAN PAGE CLIPPING $445 / $4.5K 257 $2 /1K ",
+  "raw": " creatorXchange \u00b7 1mo Kim Constable \u00b7 FAN PAGE CLIPPING $448 / $4.5K 257 $2 /1K ",
   "total": 32,
   "verdict": "STOP",
   "stops": [
@@ -2414,6 +2307,42 @@
   "link": "https://contentrewards.com/c/campaigns/f061f805-1542-4c11-830b-99c3444acc93",
   "raw": " Artist Influence \u00b7 today Deki Alem - Pretty Toes GTA VI, 90s Film, Sports $0 / $1K 0 $1 /1K ",
   "total": 31,
+  "verdict": "STOP",
+  "stops": [
+   "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)"
+  ]
+ },
+ {
+  "name": "The Weeknd x GTA VI",
+  "org": "Clouted",
+  "category": null,
+  "lane": "C",
+  "rate": 1.0,
+  "budget_left": 3800.0,
+  "budget_total": 3800.0,
+  "views": null,
+  "clippers": 0,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 12,
+   "paid out": 0,
+   "competition": 5,
+   "lane fit": 7,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/4f3b245f-6ee2-4e78-99db-7392a95e6654",
+  "raw": " Clouted \u00b7 today The Weeknd x GTA VI $0 / $3.8K 0 $1 /1K ",
+  "total": 29,
   "verdict": "STOP",
   "stops": [
    "game footage with no person in it = a game-launch ad (rico 2026-10-29: the page would look like it just posts ads)"
@@ -2603,6 +2532,42 @@
   ]
  },
  {
+  "name": "Jake Paul x ClipFarm",
+  "org": "Clip Farm",
+  "category": null,
+  "lane": "?",
+  "rate": 0.75,
+  "budget_left": 2392.0,
+  "budget_total": 2400.0,
+  "views": null,
+  "clippers": 3,
+  "days_left": null,
+  "days_est": null,
+  "funded_ago": null,
+  "platforms": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
+  "submissions": null,
+  "application_only": null,
+  "pts": {
+   "pay+budget": 11,
+   "paid out": 0,
+   "competition": 10,
+   "lane fit": 0,
+   "entertainment": 0,
+   "platform guessed": -3
+  },
+  "link": "https://contentrewards.com/c/campaigns/633b0bc3-fa86-4ad3-985b-861e60e3c2c5",
+  "raw": " Clip Farm \u00b7 1d Jake Paul x ClipFarm $8 / $2.4K 3 $0.75 /1K ",
+  "total": 25,
+  "verdict": "STOP",
+  "stops": [
+   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
+  ]
+ },
+ {
   "name": "WatchMeWin Clipping",
   "org": "WMW CLIPPING",
   "category": null,
@@ -2674,42 +2639,6 @@
   "verdict": "STOP",
   "stops": [
    "wants a dedicated / niche-matching account (Reach style; rico dropped TJR for this 2026-10-30)",
-   "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
-  ]
- },
- {
-  "name": "Jake Paul x ClipFarm",
-  "org": "Clip Farm",
-  "category": null,
-  "lane": "?",
-  "rate": 0.75,
-  "budget_left": 2400.0,
-  "budget_total": 2400.0,
-  "views": null,
-  "clippers": 0,
-  "days_left": null,
-  "days_est": null,
-  "funded_ago": null,
-  "platforms": [
-   "youtube",
-   "tiktok",
-   "instagram"
-  ],
-  "submissions": null,
-  "application_only": null,
-  "pts": {
-   "pay+budget": 9,
-   "paid out": 0,
-   "competition": 5,
-   "lane fit": 0,
-   "entertainment": 0,
-   "platform guessed": -3
-  },
-  "link": "https://contentrewards.com/c/campaigns/633b0bc3-fa86-4ad3-985b-861e60e3c2c5",
-  "raw": " Clip Farm \u00b7 today Jake Paul x ClipFarm $0 / $2.4K 0 $0.75 /1K ",
-  "total": 15,
-  "verdict": "STOP",
-  "stops": [
    "fits none of the three accounts (no clear topic for YouTube money, Instagram drama or TikTok entertainment)"
   ]
  }
